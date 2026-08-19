@@ -1,0 +1,136 @@
+{
+  "ok": true,
+  "generated": "2026-08-18T09:15:00.000Z",
+  "schema_version": 1,
+  "warnings": [],
+
+  "_comment": "A sample of what the Apps Script returns, used as a test fixture. Values here are DELIBERATELY different from the fallback set in config.js / services-data.js so that pointing CONTENT_API at this file proves the live path actually replaced the fallback. See apps-script/README.md.",
+
+  "services": [
+    { "id": "safety-check", "name": "Free Safety Check", "category": "Servicing",
+      "description": "A free thirty-point look over the whole bike. You leave with a written list of what needs doing and what each job costs.",
+      "price": 0, "price_type": "fixed", "duration": 20, "parts": "none",
+      "same_day": true, "parts_order": false,
+      "features": ["No appointment needed", "Written report"], "prep": ["Just bring the bike in"],
+      "aftercare": "Keep the report. Anything we quote is held for 30 days.",
+      "image": "", "featured": true, "sort_order": 10 },
+
+    { "id": "essential-service", "name": "Essential Service", "category": "Servicing",
+      "description": "The one most bikes actually need. Gears indexed, brakes adjusted, wheels trued, drivetrain cleaned.",
+      "price": 55, "price_type": "from", "duration": 60, "parts": "customer",
+      "same_day": true, "parts_order": false,
+      "features": ["Gears and brakes set up", "Wheels trued"], "prep": ["Drop off before 10am"],
+      "aftercare": "Bring it back in a week for a free re-adjustment.",
+      "image": "", "featured": false, "sort_order": 20 },
+
+    { "id": "full-service", "name": "Full Service", "category": "Servicing",
+      "description": "Wheels out, bearings checked, drivetrain degreased off the bike and the frame cleaned properly.",
+      "price": 85, "price_type": "fixed", "duration": 150, "parts": "customer",
+      "same_day": false, "parts_order": false,
+      "features": ["Bearings checked", "Frame cleaned"], "prep": ["Allow us the bike for a full day"],
+      "aftercare": "Worth doing once a year.",
+      "image": "", "featured": false, "sort_order": 30 },
+
+    { "id": "wheel-truing", "name": "Wheel Truing", "category": "Wheels & Tyres",
+      "description": "Buckles and hops taken out on the truing stand, with spoke tension evened up across the wheel.",
+      "price": 22, "price_type": "from", "duration": 40, "parts": "none",
+      "same_day": true, "parts_order": false,
+      "features": ["On the stand, not in the frame"], "prep": ["Bring the bike, or just the wheel"],
+      "aftercare": "One small follow-up is free.",
+      "image": "", "featured": false, "sort_order": 40 },
+
+    { "id": "gear-adjustment", "name": "Gear Adjustment & Indexing", "category": "Gears & Brakes",
+      "description": "Cable tension, limit screws and hanger alignment set so every shift lands first time.",
+      "price": 18, "price_type": "from", "duration": 30, "parts": "none",
+      "same_day": true, "parts_order": false,
+      "features": ["Front and rear indexed"], "prep": ["Ride it in so we can hear it"],
+      "aftercare": "Free re-index inside a month.",
+      "image": "", "featured": false, "sort_order": 50 },
+
+    { "id": "ebike-service", "name": "E-Bike Full Service", "category": "E-Bikes",
+      "description": "A full mechanical service plus a diagnostic read of the motor and a written battery health report.",
+      "price": 95, "price_type": "from", "duration": 180, "parts": "customer",
+      "same_day": false, "parts_order": true,
+      "features": ["Motor diagnostics", "Battery health report"], "prep": ["Bring the battery and charger"],
+      "aftercare": "Service an e-bike twice a year.",
+      "image": "", "featured": false, "sort_order": 60 },
+
+    { "id": "we-buy-parts", "name": "We Buy Bikes & Parts", "category": "Bikes & Parts",
+      "description": "We buy complete bikes, wheelsets, groupsets and boxes of good used parts. Same-day offer.",
+      "price": null, "price_type": "contact", "duration": 30, "parts": "none",
+      "same_day": true, "parts_order": false,
+      "features": ["Cash or part-exchange", "Free valuation"], "prep": ["Bring the parts in"],
+      "aftercare": "A valuation is held for 14 days.",
+      "image": "", "featured": true, "sort_order": 70 },
+
+    { "id": "bar-tape-rewrap", "name": "Bar Tape Rewrap", "category": "Servicing",
+      "description": "New tape wrapped evenly and finished properly, with the cables re-taped underneath. A service with no detail page on disk.",
+      "price": 14, "price_type": "fixed", "duration": 20, "parts": "customer",
+      "same_day": true, "parts_order": false,
+      "features": ["While you wait"], "prep": ["Bring the tape or buy it here"],
+      "aftercare": "Re-wrap once a year if you ride in the wet.",
+      "image": "", "featured": false, "sort_order": 25 }
+  ],
+
+  "categories": [
+    { "id": "cat-01", "name": "Servicing",      "slug": "servicing",         "blurb": "Safety checks, tune-ups and full services.", "sort_order": 10 },
+    { "id": "cat-02", "name": "Wheels & Tyres", "slug": "wheels-tyres",      "blurb": "Punctures, tubeless, truing and hubs.",      "sort_order": 20 },
+    { "id": "cat-03", "name": "Gears & Brakes", "slug": "drivetrain-brakes", "blurb": "Indexing, cables, chains and bleeds.",       "sort_order": 30 },
+    { "id": "cat-04", "name": "E-Bikes",        "slug": "ebikes",            "blurb": "Motors, batteries, lights and wiring.",      "sort_order": 40 },
+    { "id": "cat-05", "name": "Bikes & Parts",  "slug": "bikes-parts",       "blurb": "Used bikes, part-exchange and builds.",      "sort_order": 50 }
+  ],
+
+  "bikes": [
+    { "id": "ub-01", "name": "Trek FX 2 Hybrid", "type": "Hybrid", "size": "M · 54cm", "price": 265, "year": 2021, "gears": "3x8", "condition": "Excellent", "note": "Price dropped this week. New chain, cassette and tyres fitted here.", "image": "", "sold": false, "sort_order": 10 },
+    { "id": "ub-07", "name": "Cube Touring Hybrid E-Bike", "type": "E-Bike", "size": "L · 58cm", "price": 940, "year": 2020, "gears": "1x10", "condition": "Very good", "note": "Bosch motor. Battery tested at 87% of original capacity.", "image": "", "sold": false, "sort_order": 20 },
+    { "id": "ub-08", "name": "Ribble CGR Gravel", "type": "Gravel", "size": "M · 54cm", "price": 680, "year": 2021, "gears": "1x11", "condition": "Excellent", "note": "Hydraulic discs, set up tubeless here and holding pressure.", "image": "", "sold": true, "sort_order": 30 }
+  ],
+
+  "promotions": [
+    { "id": "pr-01", "type": "marquee", "title": "", "text": "Winter service offer — full service £70 through February", "button_text": "", "button_url": "", "start_date": "", "end_date": "" },
+    { "id": "pr-02", "type": "marquee", "title": "", "text": "We buy bikes and parts — same-day cash offer", "button_text": "", "button_url": "", "start_date": "", "end_date": "" },
+    { "id": "pr-03", "type": "marquee", "title": "", "text": "EXPIRED — this must never appear on the site", "button_text": "", "button_url": "", "start_date": "2020-01-01", "end_date": "2020-12-31" },
+    { "id": "pr-04", "type": "popup", "title": "Free Winter Check", "text": "Book a free winter safety check before the salt does its worst. No appointment needed.", "button_text": "Book my winter check", "button_url": "book:essential-service", "start_date": "", "end_date": "" },
+    { "id": "pr-05", "type": "popup", "title": "FUTURE — must not appear", "text": "This popup starts in 2099.", "button_text": "No", "button_url": "", "start_date": "2099-01-01", "end_date": "" },
+    { "id": "pr-06", "type": "banner", "title": "Banner", "text": "Banners are accepted but not rendered on this site.", "button_text": "", "button_url": "", "start_date": "", "end_date": "" }
+  ],
+
+  "team": [
+    { "id": "tm-02", "name": "Rosa Okonjo", "role": "Workshop Manager", "specialisms": ["Motor diagnostics", "Batteries", "Wiring"], "bio": "Promoted, and now the one who runs the bench. If it has a motor in it, it comes to me.", "image": "", "phone": "+44 7700 900222", "email": "rosa@example.co.uk", "whatsapp": "447700900222", "lead": true, "location": "loc-01", "booking_url": "", "sort_order": 10 },
+    { "id": "tm-03", "name": "Sam Bright", "role": "Wheel Builder", "specialisms": ["Hand-built wheels", "Truing", "Hubs"], "bio": "", "image": "", "phone": "+44 7700 900125", "email": "sam@example.co.uk", "whatsapp": "", "lead": false, "location": "loc-01", "booking_url": "", "sort_order": 20 },
+    { "id": "tm-07", "name": "Priya Raman", "role": "Apprentice Mechanic", "specialisms": ["Punctures", "Safety checks"], "bio": "", "image": "", "phone": "", "email": "priya@example.co.uk", "whatsapp": "", "lead": false, "location": "loc-01", "booking_url": "", "sort_order": 30 }
+  ],
+
+  "locations": [
+    { "id": "loc-01", "name": "Central Milton Keynes", "address": "Unit 9, Midsummer Arcade, Central Milton Keynes", "postcode": "MK9 3BA", "phone": "+44 7700 900999", "maps_query": "Midsummer Boulevard, Central Milton Keynes, MK9 3BA", "booking_url": "" }
+  ],
+
+  "business": {
+    "business_name": "Spoke & Sprocket",
+    "legal_name": "Spoke & Sprocket Cycle Works Ltd",
+    "company_number": "12345678",
+    "accreditation_number": "998877",
+    "insurer": "Test Insurance Ltd",
+    "phone": "+44 7700 900999",
+    "email": "workshop@example.co.uk",
+    "email_feedback": "feedback@example.co.uk",
+    "whatsapp": "447700900999",
+    "address": "Unit 9, Midsummer Arcade, Central Milton Keynes",
+    "postcode": "MK9 3BA",
+    "maps_query": "Midsummer Boulevard, Central Milton Keynes, MK9 3BA",
+    "instagram": "https://instagram.com/example",
+    "facebook": "",
+    "booking_url": "https://calendly.com/hannanahmad12-i4z0",
+    "deposit": 25,
+    "cancellation_hours": 24,
+    "used_bike_warranty_months": 6,
+    "intro_text": "Rolling again by Friday",
+    "opening_monday": "8:00 – 18:00",
+    "opening_tuesday": "8:00 – 18:00",
+    "opening_wednesday": "8:00 – 18:00",
+    "opening_thursday": "8:00 – 20:00",
+    "opening_friday": "8:00 – 20:00",
+    "opening_saturday": "9:00 – 16:00",
+    "opening_sunday": "Closed"
+  }
+}

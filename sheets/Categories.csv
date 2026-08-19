@@ -1,0 +1,6 @@
+id,name,slug,blurb,active,sort_order
+cat-01,Servicing,servicing,"Safety checks, tune-ups, full services and rebuilds.",TRUE,10
+cat-02,Wheels & Tyres,wheels-tyres,"Punctures, tubeless, truing, hubs and hand-built wheels.",TRUE,20
+cat-03,Gears & Brakes,drivetrain-brakes,"Indexing, cables, chains, cassettes and hydraulic bleeds.",TRUE,30
+cat-04,E-Bikes,ebikes,"Motor diagnostics, battery health, lights and wiring.",TRUE,40
+cat-05,Bikes & Parts,bikes-parts,"Pre-loved bikes for sale, part-exchange and custom builds.",TRUE,50

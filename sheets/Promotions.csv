@@ -1,0 +1,6 @@
+id,type,title,text,button_text,button_url,active,start_date,end_date
+pr-01,marquee,,Free safety check on any bike — no appointment needed,,,TRUE,,
+pr-02,marquee,,Punctures and gear tweaks fixed while you wait,,,TRUE,,
+pr-03,marquee,,"Serviced pre-loved bikes in stock from £120, all with a 3-month warranty",,,TRUE,,
+pr-04,marquee,,"We buy bikes, wheels and groupsets — bring them in for a same-day cash offer",,,TRUE,,
+pr-05,popup,Free Safety Check,"A free thirty-point check and a written, priced quote — no appointment, no obligation to book any of the work.",Book my free check,book:safety-check,TRUE,,

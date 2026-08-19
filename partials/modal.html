@@ -1,0 +1,100 @@
+<div class="modal-bg" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+  <div class="modal" role="document">
+    <div class="modal-hd">
+      <div>
+        <h3 id="m-title">Book your bike in</h3>
+        <div class="psub" id="m-sub"></div>
+      </div>
+      <button type="button" class="x" id="m-close" aria-label="Close form">&#10005;</button>
+    </div>
+    <div class="modal-bd">
+      <form id="m-form" novalidate>
+        <div class="form-error" id="m-error" role="alert"></div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="m-fname">First name <span class="req">*</span></label>
+            <input id="m-fname" name="firstName" type="text" autocomplete="given-name" required aria-describedby="m-fname-err">
+            <p class="field-err" id="m-fname-err"></p>
+          </div>
+          <div class="field">
+            <label for="m-lname">Last name <span class="opt">(optional)</span></label>
+            <input id="m-lname" name="lastName" type="text" autocomplete="family-name">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="m-email">Email <span class="req">*</span></label>
+            <input id="m-email" name="email" type="email" autocomplete="email" required aria-describedby="m-email-err">
+            <p class="field-err" id="m-email-err"></p>
+          </div>
+          <div class="field">
+            <label for="m-phone">Phone <span class="opt">(optional)</span></label>
+            <input id="m-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+        </div>
+
+        <!-- Customers booking work in. The job list is built from
+             services-data.js by initServicePicker(), so it can never drift. -->
+        <div class="field" data-audience="client">
+          <label for="m-service-pick">What does it need?</label>
+          <select id="m-service-pick" name="serviceName"></select>
+        </div>
+        <div class="form-row" data-audience="client">
+          <div class="field">
+            <label for="m-date">Preferred drop-off date <span class="opt">(optional)</span></label>
+            <input type="date" id="m-date" name="preferredDate">
+          </div>
+          <div class="field">
+            <label for="m-time">Preferred time <span class="opt">(optional)</span></label>
+            <select id="m-time" name="preferredTime">
+              <option value="">Any time</option>
+              <option>Morning (from 9am)</option>
+              <option>Afternoon (from 12pm)</option>
+              <option>Late afternoon (from 3pm)</option>
+              <option>Evening (from 5pm)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- People selling a bike or parts to us -->
+        <div class="field" data-audience="seller" hidden>
+          <label for="m-item">What are you selling? <span class="req">*</span></label>
+          <input id="m-item" name="item" type="text" aria-describedby="m-item-err" placeholder="Whole bike, wheelset, groupset, box of parts…">
+          <p class="field-err" id="m-item-err"></p>
+        </div>
+        <div class="form-row" data-audience="seller" hidden>
+          <div class="field">
+            <label for="m-condition">Condition <span class="opt">(optional)</span></label>
+            <select id="m-condition" name="condition">
+              <option value="">Select…</option>
+              <option>As new</option><option>Good, used</option><option>Well used but working</option><option>Needs work</option><option>For parts only</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="m-photos">Link to photos <span class="opt">(optional)</span></label>
+            <input id="m-photos" name="photos" type="text" inputmode="url" placeholder="Photo album, listing or drive link">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="m-message" id="m-message-label">Anything we should know? <span class="opt">(optional)</span></label>
+          <textarea id="m-message" name="message" rows="2"></textarea>
+        </div>
+
+        <input type="hidden" id="m-service">
+        <button class="btn btn-black u-full" id="m-submit" type="submit">Request this booking</button>
+        <p class="note" id="m-note"></p>
+      </form>
+
+      <div class="success" id="m-success" role="status">
+        <div class="tick">&#10003;</div>
+        <h3 id="m-success-title">Request sent</h3>
+        <p id="m-success-txt"></p>
+        <p id="m-success-next"></p>
+        <a class="btn btn-outline btn-sm u-mt-14" id="m-success-cta" href="/booking.html">See how booking works &rarr;</a>
+      </div>
+    </div>
+  </div>
+</div>

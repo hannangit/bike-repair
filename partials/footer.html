@@ -1,0 +1,128 @@
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><div class="foot-brand" data-biz="business_name">Spoke &amp; Sprocket</div><p>Bike repair, servicing and pre-loved bikes in Central Milton Keynes — plus we buy bikes, wheels, groupsets and good used parts.</p></div>
+      <div><h5>Workshop</h5><ul><li><a href="/services.html">Full Menu &amp; Prices</a></li><li><a href="/services.html?category=Servicing">Servicing</a></li><li><a href="/services.html?category=Wheels%20%26%20Tyres">Wheels &amp; Tyres</a></li><li><a href="/services.html?category=Gears%20%26%20Brakes">Gears &amp; Brakes</a></li><li><a href="/services.html?category=E-Bikes">E-Bikes</a></li></ul></div>
+      <div><h5>Booking</h5><ul><li><a href="/booking.html">How Booking Works</a></li><li><a href="/book-appointment.html">Book Your Bike In</a></li><li><a href="/booking.html#deposit">Deposits &amp; Cancellations</a></li><li><a href="/visit-us.html">Getting Here</a></li></ul></div>
+      <div><h5>Buy &amp; Sell</h5><ul><li><a href="/bikes-for-sale.html">Pre-loved Bikes in Stock</a></li><li><a href="/sell-to-us.html">Sell Us Your Bike</a></li><li><a href="/sell-to-us.html#parts">We Buy Parts</a></li><li><a href="/bikes-for-sale.html#warranty">Our 3-Month Warranty</a></li></ul></div>
+      <div><h5>Bike Care</h5><ul>
+        <li><a href="/bike-care-hub.html">Bike Care Hub</a></li>
+        <li><a href="/care/maintenance.html">Maintenance Guide</a></li>
+        <li><a href="/care/maintenance.html#workshop-terms">Workshop Terms</a></li>
+        <li><a href="/care/complaints.html">Feedback &amp; Complaints</a></li>
+        <li><a href="/team.html">Our Mechanics</a></li>
+        <li><a href="/index.html#reviews">Reviews</a></li>
+      </ul></div>
+      <div><h5>Contact</h5><ul>
+        <li><a href="tel:+447700900123" data-biz-href="phone" data-biz="phone">+44 7700 900123</a></li>
+        <li><a href="mailto:hello@spokeandsprocket.co.uk" data-biz-href="email" data-biz="email">hello@spokeandsprocket.co.uk</a><br><span class="foot-note">General enquiries</span></li>
+        <li><a href="mailto:feedback@spokeandsprocket.co.uk" data-biz-href="email_feedback" data-biz="email_feedback">feedback@spokeandsprocket.co.uk</a><br><span class="foot-note">Feedback &amp; complaints</span></li>
+      </ul></div>
+    </div>
+    <div class="footer-legal">
+      <p><span data-biz="legal_name">Spoke &amp; Sprocket Cycle Works Ltd</span> — Company No: <span data-biz="company_number">[00000000]</span></p>
+      <p data-biz="address">Unit 4, Silbury Arcade, Central Milton Keynes, MK9 3AG</p>
+      <p>Cytech-accredited workshop — certificate No: <span data-biz="accreditation_number">[000000]</span></p>
+      <p>Public liability insurance held with <span data-biz="insurer">[insurer]</span></p>
+    </div>
+    <div class="foot-bottom"><span class="footer-copyright">Copyright &copy; 2026 <span data-biz="legal_name">Spoke &amp; Sprocket Cycle Works Ltd</span></span></div>
+  </div>
+</footer>
+
+<!-- Floating contact icons. No container background or divider — each icon is
+     its own glass pill sitting directly over the page. Navigation text stays in
+     the header; nothing is duplicated here. Hidden at <=768px, where the
+     WhatsApp button takes over. -->
+<div class="floating-social-bar" role="group" aria-label="Contact us">
+  <a class="social-icon" data-social="instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram" hidden><span data-icon="instagram" data-icon-size="19"></span></a>
+  <a class="social-icon" href="https://wa.me/447700900123" data-biz-href="whatsapp" target="_blank" rel="noopener" aria-label="Message us on WhatsApp"><span data-icon="whatsapp" data-icon-size="19"></span></a>
+  <a class="social-icon" href="tel:+447700900123" data-biz-href="phone" aria-label="Call the workshop"><span data-icon="phone" data-icon-size="19"></span></a>
+  <!-- The only persistent book CTA on desktop, now the header button is gone. -->
+  <button class="social-icon social-icon--cta" type="button" data-book="" aria-label="Book your bike in"><span data-icon="calendar" data-icon-size="19"></span></button>
+</div>
+
+<button class="to-top" type="button" data-action="to-top" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5"/><path d="M5 12l7-7 7 7"/>
+  </svg>
+</button>
+
+<!-- ============================================================
+     WhatsApp assistant.
+
+     A chat-style front door to WhatsApp — NOT a language model. Every reply
+     below is written by us and picked from a fixed list; the assistant can
+     answer the handful of questions people actually ask (hours, address,
+     prices, whether we buy bikes) from live sheet data, and hands anything
+     else to a human on WhatsApp with the conversation pre-filled. That is
+     why the greeting says "automated" rather than pretending otherwise.
+
+     It replaces the old plain green WhatsApp button and now owns the
+     bottom-right corner at every width; the back-to-top button sits above it.
+     Content is injected by initChat() so the answers stay in step with the
+     Google Sheet.
+     ============================================================ -->
+<div class="chat" id="chat">
+  <button class="chat-launcher" id="chat-launcher" type="button"
+          data-action="chat-toggle" aria-expanded="false" aria-controls="chat-panel"
+          aria-label="Chat with the workshop assistant">
+    <span class="chat-launcher-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="7" width="18" height="12" rx="3"/><path d="M12 7V4"/><circle cx="12" cy="3" r="1.2"/>
+        <circle cx="8.5" cy="13" r="1.3" fill="currentColor" stroke="none"/>
+        <circle cx="15.5" cy="13" r="1.3" fill="currentColor" stroke="none"/>
+        <path d="M9.5 16.3h5"/>
+      </svg>
+    </span>
+    <span class="chat-launcher-label">Chat with us</span>
+    <span class="chat-launcher-dot" aria-hidden="true"></span>
+  </button>
+
+  <div class="chat-panel" id="chat-panel" role="dialog" aria-modal="false"
+       aria-labelledby="chat-title" hidden>
+    <div class="chat-head">
+      <span class="chat-avatar" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="7" width="18" height="12" rx="3"/><path d="M12 7V4"/><circle cx="12" cy="3" r="1.2"/>
+          <circle cx="8.5" cy="13" r="1.3" fill="currentColor" stroke="none"/>
+          <circle cx="15.5" cy="13" r="1.3" fill="currentColor" stroke="none"/>
+          <path d="M9.5 16.3h5"/>
+        </svg>
+      </span>
+      <div class="chat-head-text">
+        <strong id="chat-title">Workshop Assistant</strong>
+        <span class="chat-status"><i aria-hidden="true"></i>Automated · a mechanic is one tap away</span>
+      </div>
+      <button class="chat-close" type="button" data-action="chat-close" aria-label="Close chat">&#10005;</button>
+    </div>
+
+    <div class="chat-log" id="chat-log" role="log" aria-live="polite" aria-atomic="false"></div>
+
+    <div class="chat-replies" id="chat-replies"></div>
+
+    <div class="chat-foot">
+      <a class="chat-wa" id="chat-wa" href="https://wa.me/447700900123" target="_blank" rel="noopener">
+        <span data-icon="whatsapp" data-icon-size="18"></span>
+        Continue on WhatsApp
+      </a>
+      <p class="chat-disclaimer">Automated answers. Nothing you type here is sent until you open WhatsApp.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Floating free-check offer. Sits bottom-LEFT because the chat assistant
+     owns the bottom-right corner.
+     Collapsed state is remembered, so it can't nag on every page. -->
+<aside class="consult" id="consult" aria-label="Free safety check offer">
+  <button class="consult-pill" type="button" data-action="consult-expand" aria-expanded="true" aria-controls="consult-body">
+    <span class="consult-spark" aria-hidden="true">&#10022;</span>
+    <span>Free Safety Check</span>
+  </button>
+
+  <div class="consult-body" id="consult-body">
+    <button class="consult-collapse" type="button" data-action="consult-collapse" aria-label="Collapse this offer">&#8211;</button>
+    <h3>Free Safety Check</h3>
+    <p>A free thirty-point check and a written, priced quote — no appointment, no obligation to book any of the work.</p>
+    <button class="btn btn-accent btn-sm consult-cta" type="button" data-book="safety-check">Book my free check</button>
+  </div>
+</aside>

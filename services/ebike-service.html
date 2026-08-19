@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Bike Full Service | Spoke &amp; Sprocket</title>
+<meta name="description" content="E-bike servicing in Central Milton Keynes — full mechanical service, motor diagnostics and a written battery health report.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script>try{if(localStorage.getItem("sns-theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}</script>
+</head>
+<body data-service="ebike-service">
+
+<!-- @header -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Announcement ticker. Offers only. Content is injected by initTicker() so the
+     loop can be duplicated for a seamless wrap. -->
+<div class="ticker" id="ticker" hidden>
+  <div class="ticker-track" id="ticker-track"></div>
+</div>
+
+
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../index.html" data-biz="business_name">Spoke &amp; Sprocket</a>
+
+    <!-- Five destinations, no dropdowns. Everything secondary (bike care,
+         maintenance guide, the team, workshop terms) lives in the footer. -->
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../services.html" data-nav="services" data-active="1">Repairs &amp; Servicing</a>
+      <a href="../bikes-for-sale.html" data-nav="bikes">Used Bikes</a>
+      <a href="../sell-to-us.html" data-nav="sell">Sell to Us</a>
+      <a href="../booking.html" data-nav="booking">Booking</a>
+      <a href="../visit-us.html" data-nav="visit">Find Us</a>
+    </nav>
+
+    <div class="nav-cta">
+      <div class="theme-switch" role="group" aria-label="Colour theme">
+        <button type="button" class="theme-pill" data-theme-set="light" aria-pressed="true">Light</button>
+        <button type="button" class="theme-pill" data-theme-set="dark" aria-pressed="false">Dark</button>
+      </div>
+      <button type="button" class="burger" data-action="toggle-menu" aria-label="Menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+
+</header>
+
+<!-- The drawer and its backdrop MUST stay outside <header>.
+     The header has backdrop-filter, which makes it the containing block for any
+     position:fixed descendant — nested in there, the drawer's top:0/bottom:0
+     resolved against the 71px header instead of the viewport, so it opened
+     ~100px tall and showed one link at a time. -->
+<div class="menu-backdrop" id="menu-backdrop" data-action="close-menu" aria-hidden="true"></div>
+
+<div class="mobile-menu" id="mmenu" role="dialog" aria-modal="true" aria-label="Menu">
+  <button type="button" class="menu-close" data-action="close-menu" aria-label="Close menu">&#10005;</button>
+  <a href="../services.html">Repairs &amp; Servicing</a>
+  <a href="../bikes-for-sale.html">Used Bikes</a>
+  <a href="../sell-to-us.html">Sell to Us</a>
+  <a href="../booking.html">Booking</a>
+  <a href="../bike-care-hub.html">Bike Care</a>
+  <a href="../visit-us.html">Find Us</a>
+  <a href="../index.html#contact">Contact</a>
+  <span class="mm-group">Appearance</span>
+  <div class="theme-switch" role="group" aria-label="Colour theme">
+    <button type="button" class="theme-pill" data-theme-set="light" aria-pressed="true">Light</button>
+    <button type="button" class="theme-pill" data-theme-set="dark" aria-pressed="false">Dark</button>
+  </div>
+  <button class="btn btn-accent mm-book" type="button" data-book="">Book your bike in</button>
+</div>
+<!-- @/header -->
+
+<main id="main">
+
+<section class="block u-pb-0">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> / <a href="../services.html">Repairs &amp; Servicing</a> / <span id="bc-title">Loading&hellip;</span></nav>
+    <div class="gallery" id="gallery"></div>
+    <div class="detail-grid">
+      <div class="detail-info" id="info"></div>
+      <div class="sidebar-card" id="sidebar"></div>
+    </div>
+    <div id="detail-cta" class="u-mt-44"></div>
+  </div>
+</section>
+
+<section class="block bg-alt u-mt-60">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">You might also need</span><h2>Other jobs</h2></div>
+    <div class="prop-grid" id="similar"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- @footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><div class="foot-brand" data-biz="business_name">Spoke &amp; Sprocket</div><p>Bike repair, servicing and pre-loved bikes in Central Milton Keynes — plus we buy bikes, wheels, groupsets and good used parts.</p></div>
+      <div><h5>Workshop</h5><ul><li><a href="../services.html">Full Menu &amp; Prices</a></li><li><a href="../services.html?category=Servicing">Servicing</a></li><li><a href="../services.html?category=Wheels%20%26%20Tyres">Wheels &amp; Tyres</a></li><li><a href="../services.html?category=Gears%20%26%20Brakes">Gears &amp; Brakes</a></li><li><a href="../services.html?category=E-Bikes">E-Bikes</a></li></ul></div>
+      <div><h5>Booking</h5><ul><li><a href="../booking.html">How Booking Works</a></li><li><a href="../book-appointment.html">Book Your Bike In</a></li><li><a href="../booking.html#deposit">Deposits &amp; Cancellations</a></li><li><a href="../visit-us.html">Getting Here</a></li></ul></div>
+      <div><h5>Buy &amp; Sell</h5><ul><li><a href="../bikes-for-sale.html">Pre-loved Bikes in Stock</a></li><li><a href="../sell-to-us.html">Sell Us Your Bike</a></li><li><a href="../sell-to-us.html#parts">We Buy Parts</a></li><li><a href="../bikes-for-sale.html#warranty">Our 3-Month Warranty</a></li></ul></div>
+      <div><h5>Bike Care</h5><ul>
+        <li><a href="../bike-care-hub.html">Bike Care Hub</a></li>
+        <li><a href="../care/maintenance.html">Maintenance Guide</a></li>
+        <li><a href="../care/maintenance.html#workshop-terms">Workshop Terms</a></li>
+        <li><a href="../care/complaints.html">Feedback &amp; Complaints</a></li>
+        <li><a href="../team.html">Our Mechanics</a></li>
+        <li><a href="../index.html#reviews">Reviews</a></li>
+      </ul></div>
+      <div><h5>Contact</h5><ul>
+        <li><a href="tel:+447700900123" data-biz-href="phone" data-biz="phone">+44 7700 900123</a></li>
+        <li><a href="mailto:hello@spokeandsprocket.co.uk" data-biz-href="email" data-biz="email">hello@spokeandsprocket.co.uk</a><br><span class="foot-note">General enquiries</span></li>
+        <li><a href="mailto:feedback@spokeandsprocket.co.uk" data-biz-href="email_feedback" data-biz="email_feedback">feedback@spokeandsprocket.co.uk</a><br><span class="foot-note">Feedback &amp; complaints</span></li>
+      </ul></div>
+    </div>
+    <div class="footer-legal">
+      <p><span data-biz="legal_name">Spoke &amp; Sprocket Cycle Works Ltd</span> — Company No: <span data-biz="company_number">[00000000]</span></p>
+      <p data-biz="address">Unit 4, Silbury Arcade, Central Milton Keynes, MK9 3AG</p>
+      <p>Cytech-accredited workshop — certificate No: <span data-biz="accreditation_number">[000000]</span></p>
+      <p>Public liability insurance held with <span data-biz="insurer">[insurer]</span></p>
+    </div>
+    <div class="foot-bottom"><span class="footer-copyright">Copyright &copy; 2026 <span data-biz="legal_name">Spoke &amp; Sprocket Cycle Works Ltd</span></span></div>
+  </div>
+</footer>
+
+<!-- Floating contact icons. No container background or divider — each icon is
+     its own glass pill sitting directly over the page. Navigation text stays in
+     the header; nothing is duplicated here. Hidden at <=768px, where the
+     WhatsApp button takes over. -->
+<div class="floating-social-bar" role="group" aria-label="Contact us">
+  <a class="social-icon" data-social="instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram" hidden><span data-icon="instagram" data-icon-size="19"></span></a>
+  <a class="social-icon" href="https://wa.me/447700900123" data-biz-href="whatsapp" target="_blank" rel="noopener" aria-label="Message us on WhatsApp"><span data-icon="whatsapp" data-icon-size="19"></span></a>
+  <a class="social-icon" href="tel:+447700900123" data-biz-href="phone" aria-label="Call the workshop"><span data-icon="phone" data-icon-size="19"></span></a>
+  <!-- The only persistent book CTA on desktop, now the header button is gone. -->
+  <button class="social-icon social-icon--cta" type="button" data-book="" aria-label="Book your bike in"><span data-icon="calendar" data-icon-size="19"></span></button>
+</div>
+
+<button class="to-top" type="button" data-action="to-top" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5"/><path d="M5 12l7-7 7 7"/>
+  </svg>
+</button>
+
+<!-- ============================================================
+     WhatsApp assistant.
+
+     A chat-style front door to WhatsApp — NOT a language model. Every reply
+     below is written by us and picked from a fixed list; the assistant can
+     answer the handful of questions people actually ask (hours, address,
+     prices, whether we buy bikes) from live sheet data, and hands anything
+     else to a human on WhatsApp with the conversation pre-filled. That is
+     why the greeting says "automated" rather than pretending otherwise.
+
+     It replaces the old plain green WhatsApp button and now owns the
+     bottom-right corner at every width; the back-to-top button sits above it.
+     Content is injected by initChat() so the answers stay in step with the
+     Google Sheet.
+     ============================================================ -->
+<div class="chat" id="chat">
+  <button class="chat-launcher" id="chat-launcher" type="button"
+          data-action="chat-toggle" aria-expanded="false" aria-controls="chat-panel"
+          aria-label="Chat with the workshop assistant">
+    <span class="chat-launcher-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="7" width="18" height="12" rx="3"/><path d="M12 7V4"/><circle cx="12" cy="3" r="1.2"/>
+        <circle cx="8.5" cy="13" r="1.3" fill="currentColor" stroke="none"/>
+        <circle cx="15.5" cy="13" r="1.3" fill="currentColor" stroke="none"/>
+        <path d="M9.5 16.3h5"/>
+      </svg>
+    </span>
+    <span class="chat-launcher-label">Chat with us</span>
+    <span class="chat-launcher-dot" aria-hidden="true"></span>
+  </button>
+
+  <div class="chat-panel" id="chat-panel" role="dialog" aria-modal="false"
+       aria-labelledby="chat-title" hidden>
+    <div class="chat-head">
+      <span class="chat-avatar" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="7" width="18" height="12" rx="3"/><path d="M12 7V4"/><circle cx="12" cy="3" r="1.2"/>
+          <circle cx="8.5" cy="13" r="1.3" fill="currentColor" stroke="none"/>
+          <circle cx="15.5" cy="13" r="1.3" fill="currentColor" stroke="none"/>
+          <path d="M9.5 16.3h5"/>
+        </svg>
+      </span>
+      <div class="chat-head-text">
+        <strong id="chat-title">Workshop Assistant</strong>
+        <span class="chat-status"><i aria-hidden="true"></i>Automated · a mechanic is one tap away</span>
+      </div>
+      <button class="chat-close" type="button" data-action="chat-close" aria-label="Close chat">&#10005;</button>
+    </div>
+
+    <div class="chat-log" id="chat-log" role="log" aria-live="polite" aria-atomic="false"></div>
+
+    <div class="chat-replies" id="chat-replies"></div>
+
+    <div class="chat-foot">
+      <a class="chat-wa" id="chat-wa" href="https://wa.me/447700900123" target="_blank" rel="noopener">
+        <span data-icon="whatsapp" data-icon-size="18"></span>
+        Continue on WhatsApp
+      </a>
+      <p class="chat-disclaimer">Automated answers. Nothing you type here is sent until you open WhatsApp.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Floating free-check offer. Sits bottom-LEFT because the chat assistant
+     owns the bottom-right corner.
+     Collapsed state is remembered, so it can't nag on every page. -->
+<aside class="consult" id="consult" aria-label="Free safety check offer">
+  <button class="consult-pill" type="button" data-action="consult-expand" aria-expanded="true" aria-controls="consult-body">
+    <span class="consult-spark" aria-hidden="true">&#10022;</span>
+    <span>Free Safety Check</span>
+  </button>
+
+  <div class="consult-body" id="consult-body">
+    <button class="consult-collapse" type="button" data-action="consult-collapse" aria-label="Collapse this offer">&#8211;</button>
+    <h3>Free Safety Check</h3>
+    <p>A free thirty-point check and a written, priced quote — no appointment, no obligation to book any of the work.</p>
+    <button class="btn btn-accent btn-sm consult-cta" type="button" data-book="safety-check">Book my free check</button>
+  </div>
+</aside>
+<!-- @/footer -->
+
+<!-- @modal -->
+<div class="modal-bg" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+  <div class="modal" role="document">
+    <div class="modal-hd">
+      <div>
+        <h3 id="m-title">Book your bike in</h3>
+        <div class="psub" id="m-sub"></div>
+      </div>
+      <button type="button" class="x" id="m-close" aria-label="Close form">&#10005;</button>
+    </div>
+    <div class="modal-bd">
+      <form id="m-form" novalidate>
+        <div class="form-error" id="m-error" role="alert"></div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="m-fname">First name <span class="req">*</span></label>
+            <input id="m-fname" name="firstName" type="text" autocomplete="given-name" required aria-describedby="m-fname-err">
+            <p class="field-err" id="m-fname-err"></p>
+          </div>
+          <div class="field">
+            <label for="m-lname">Last name <span class="opt">(optional)</span></label>
+            <input id="m-lname" name="lastName" type="text" autocomplete="family-name">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="m-email">Email <span class="req">*</span></label>
+            <input id="m-email" name="email" type="email" autocomplete="email" required aria-describedby="m-email-err">
+            <p class="field-err" id="m-email-err"></p>
+          </div>
+          <div class="field">
+            <label for="m-phone">Phone <span class="opt">(optional)</span></label>
+            <input id="m-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+        </div>
+
+        <!-- Customers booking work in. The job list is built from
+             services-data.js by initServicePicker(), so it can never drift. -->
+        <div class="field" data-audience="client">
+          <label for="m-service-pick">What does it need?</label>
+          <select id="m-service-pick" name="serviceName"></select>
+        </div>
+        <div class="form-row" data-audience="client">
+          <div class="field">
+            <label for="m-date">Preferred drop-off date <span class="opt">(optional)</span></label>
+            <input type="date" id="m-date" name="preferredDate">
+          </div>
+          <div class="field">
+            <label for="m-time">Preferred time <span class="opt">(optional)</span></label>
+            <select id="m-time" name="preferredTime">
+              <option value="">Any time</option>
+              <option>Morning (from 9am)</option>
+              <option>Afternoon (from 12pm)</option>
+              <option>Late afternoon (from 3pm)</option>
+              <option>Evening (from 5pm)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- People selling a bike or parts to us -->
+        <div class="field" data-audience="seller" hidden>
+          <label for="m-item">What are you selling? <span class="req">*</span></label>
+          <input id="m-item" name="item" type="text" aria-describedby="m-item-err" placeholder="Whole bike, wheelset, groupset, box of parts…">
+          <p class="field-err" id="m-item-err"></p>
+        </div>
+        <div class="form-row" data-audience="seller" hidden>
+          <div class="field">
+            <label for="m-condition">Condition <span class="opt">(optional)</span></label>
+            <select id="m-condition" name="condition">
+              <option value="">Select…</option>
+              <option>As new</option><option>Good, used</option><option>Well used but working</option><option>Needs work</option><option>For parts only</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="m-photos">Link to photos <span class="opt">(optional)</span></label>
+            <input id="m-photos" name="photos" type="text" inputmode="url" placeholder="Photo album, listing or drive link">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="m-message" id="m-message-label">Anything we should know? <span class="opt">(optional)</span></label>
+          <textarea id="m-message" name="message" rows="2"></textarea>
+        </div>
+
+        <input type="hidden" id="m-service">
+        <button class="btn btn-black u-full" id="m-submit" type="submit">Request this booking</button>
+        <p class="note" id="m-note"></p>
+      </form>
+
+      <div class="success" id="m-success" role="status">
+        <div class="tick">&#10003;</div>
+        <h3 id="m-success-title">Request sent</h3>
+        <p id="m-success-txt"></p>
+        <p id="m-success-next"></p>
+        <a class="btn btn-outline btn-sm u-mt-14" id="m-success-cta" href="../booking.html">See how booking works &rarr;</a>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- @/modal -->
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/services-data.js"></script>
+<script src="../assets/js/data-layer.js"></script>
+<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/service-detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Announcement ticker. Offers only. Content is injected by initTicker() so the
+     loop can be duplicated for a seamless wrap. -->
+<div class="ticker" id="ticker" hidden>
+  <div class="ticker-track" id="ticker-track"></div>
+</div>
+
+
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/index.html" data-biz="business_name">Spoke &amp; Sprocket</a>
+
+    <!-- Five destinations, no dropdowns. Everything secondary (bike care,
+         maintenance guide, the team, workshop terms) lives in the footer. -->
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/services.html" data-nav="services">Repairs &amp; Servicing</a>
+      <a href="/bikes-for-sale.html" data-nav="bikes">Used Bikes</a>
+      <a href="/sell-to-us.html" data-nav="sell">Sell to Us</a>
+      <a href="/booking.html" data-nav="booking">Booking</a>
+      <a href="/visit-us.html" data-nav="visit">Find Us</a>
+    </nav>
+
+    <div class="nav-cta">
+      <div class="theme-switch" role="group" aria-label="Colour theme">
+        <button type="button" class="theme-pill" data-theme-set="light" aria-pressed="true">Light</button>
+        <button type="button" class="theme-pill" data-theme-set="dark" aria-pressed="false">Dark</button>
+      </div>
+      <button type="button" class="burger" data-action="toggle-menu" aria-label="Menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+
+</header>
+
+<!-- The drawer and its backdrop MUST stay outside <header>.
+     The header has backdrop-filter, which makes it the containing block for any
+     position:fixed descendant — nested in there, the drawer's top:0/bottom:0
+     resolved against the 71px header instead of the viewport, so it opened
+     ~100px tall and showed one link at a time. -->
+<div class="menu-backdrop" id="menu-backdrop" data-action="close-menu" aria-hidden="true"></div>
+
+<div class="mobile-menu" id="mmenu" role="dialog" aria-modal="true" aria-label="Menu">
+  <button type="button" class="menu-close" data-action="close-menu" aria-label="Close menu">&#10005;</button>
+  <a href="/services.html">Repairs &amp; Servicing</a>
+  <a href="/bikes-for-sale.html">Used Bikes</a>
+  <a href="/sell-to-us.html">Sell to Us</a>
+  <a href="/booking.html">Booking</a>
+  <a href="/bike-care-hub.html">Bike Care</a>
+  <a href="/visit-us.html">Find Us</a>
+  <a href="/index.html#contact">Contact</a>
+  <span class="mm-group">Appearance</span>
+  <div class="theme-switch" role="group" aria-label="Colour theme">
+    <button type="button" class="theme-pill" data-theme-set="light" aria-pressed="true">Light</button>
+    <button type="button" class="theme-pill" data-theme-set="dark" aria-pressed="false">Dark</button>
+  </div>
+  <button class="btn btn-accent mm-book" type="button" data-book="">Book your bike in</button>
+</div>

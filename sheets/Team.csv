@@ -1,0 +1,7 @@
+id,name,role,specialisms,bio,image,phone,email,whatsapp,lead,location,booking_url,active,sort_order
+tm-01,Danny Keane,Owner & Head Mechanic,Full builds · Wheel building · Frame work,"I opened this workshop because I was tired of watching people get sold a whole new drivetrain when the chain was the only thing worn. If I can't show you the part, I'm not charging you for it.",,+44 7700 900123,danny@spokeandsprocket.co.uk,447700900123,TRUE,loc-01,,TRUE,10
+tm-02,Rosa Okonjo,E-Bike Technician,Motor diagnostics · Batteries · Wiring,,,+44 7700 900124,rosa@spokeandsprocket.co.uk,,FALSE,loc-01,,TRUE,20
+tm-03,Sam Bright,Wheel Builder,Hand-built wheels · Truing · Hubs,,,+44 7700 900125,sam@spokeandsprocket.co.uk,,FALSE,loc-01,,TRUE,30
+tm-04,Marek Hruby,Servicing & Drivetrain,Full services · Gears · Hydraulics,,,+44 7700 900126,marek@spokeandsprocket.co.uk,,FALSE,loc-01,,TRUE,40
+tm-05,Jodie Palmer,Used Bikes & Valuations,Part-exchange · Refurbishment · Bike fit,,,+44 7700 900127,jodie@spokeandsprocket.co.uk,,FALSE,loc-01,,TRUE,50
+tm-06,Amrit Thandi,Mechanic & Apprentice Lead,Punctures · Safety checks · Kids' bikes,,,+44 7700 900128,amrit@spokeandsprocket.co.uk,,FALSE,loc-01,,TRUE,60

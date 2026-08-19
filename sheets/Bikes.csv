@@ -1,0 +1,13 @@
+id,name,type,size,price,year,gears,condition,note,image,sold,active,sort_order
+ub-01,Trek FX 2 Hybrid,Hybrid,M · 54cm,285,2021,3x8,Excellent,"A commuter that has barely been used. New chain, cassette and tyres fitted here.",,FALSE,TRUE,10
+ub-02,Specialized Allez Road,Road,L · 58cm,420,2019,2x9,Very good,"Alloy frame, carbon fork. New bar tape and a full drivetrain replacement.",,FALSE,TRUE,20
+ub-03,Carrera Vengeance Hardtail,Mountain,S · 16in,165,2020,3x8,Good,"Fresh disc pads and a serviced fork. Honest scuffs along the top tube.",,FALSE,TRUE,30
+ub-04,Raleigh Pioneer Step-through,Hybrid,M · 19in,145,2018,1x7,Good,"Mudguards, rack and hub dynamo already fitted. An ideal short-hop town bike.",,FALSE,TRUE,40
+ub-05,"Apollo Junior 24""",Kids,24in wheel,95,2022,1x6,Very good,"Outgrown rather than worn out. New tyres and grips, brakes set light for small hands.",,FALSE,TRUE,50
+ub-06,Frog 52 Kids Bike,Kids,20in wheel,120,2021,1x8,Excellent,"The one to buy if you want it to hold its value. Fully serviced and ready to go.",,FALSE,TRUE,60
+ub-07,Cube Touring Hybrid E-Bike,E-Bike,L · 58cm,940,2020,1x10,Very good,"Bosch motor. Battery tested at 87% of original capacity and the report comes with it.",,FALSE,TRUE,70
+ub-08,Ribble CGR Gravel,Gravel,M · 54cm,680,2021,1x11,Excellent,"Hydraulic discs, set up tubeless here and holding pressure. One owner from new.",,FALSE,TRUE,80
+ub-09,Brompton M3L Folding,Folding,One size,620,2017,1x3,Good,"Hinges serviced and a new rear suspension block. Marks on the folding clamps.",,FALSE,TRUE,90
+ub-10,Giant Escape 3 Hybrid,Hybrid,S · 47cm,175,2019,3x7,Good,"A small frame and a good first grown-up bike. New brake pads and cables.",,FALSE,TRUE,100
+ub-11,Boardman Team Carbon,Road,M · 54cm,780,2018,2x11,Very good,"Carbon frame, checked for damage before we put it out on the floor.",,TRUE,TRUE,110
+ub-12,Voodoo Bizango Hardtail,Mountain,L · 20in,340,2020,1x11,Very good,"Trail hardtail. Fork serviced, new grips and pads throughout.",,TRUE,TRUE,120
